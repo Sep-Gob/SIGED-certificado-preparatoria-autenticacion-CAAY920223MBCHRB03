@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CAAY920223MBCHRB03
+CAAY920223MBCHRB03
